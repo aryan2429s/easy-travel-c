@@ -1,0 +1,5 @@
+4
+1|2026-11-25|MoRTH & Traffic Police|Dense Winter Fog Advisory on NH-44|Strict speed limit of 50 km/h enforced between Panipat & Karnal due to low visibility. Buses equipped with dual fog-lamps.|2
+2|2026-11-24|Haryana & Delhi Transport Dept|Mahila Yatra 30% Concession Pass Active|Women commuters travelling on all State Roadways Express services are eligible for 30% subsidized fares with voucher MAHILA30.|1
+3|2026-11-22|NHAI Highway Authority|Digital Fastag & Electronic QR Boarding Circular|All inter-state bus passenger terminals now support instant contactless digital boarding pass verification for paperless travel.|1
+4|2026-11-20|Himachal Road Transport (HRTC)|Hill Route Safety Protocol: Solan-Shimla Corridor|Night speed restrictions applied on mountainous bends. Passenger manifests verified at Kalka checkpost.|3
